@@ -1,0 +1,7 @@
+                        scenario  baseline_pred_tCO2  scenario_pred_tCO2  reduction_pct
+coal_to_gas_switch (40% of coal)         805637.8125         744042.3750           7.65
+            cut_idle_time (-30%)         805637.8125         804596.7500           0.13
+ efficiency_upgrade (-5% energy)         805637.8125         774127.6250           3.91
+        renewables (+5 pp share)         805637.8125         774968.9375           3.81
+             ALL_LEVERS_COMBINED         805637.8125         691169.8125          14.21
+portfolio_all_levers_pct=13.31

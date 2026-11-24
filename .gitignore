@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+data/features.csv
+data/readings.csv
+outputs/test_predictions.csv

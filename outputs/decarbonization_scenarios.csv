@@ -1,0 +1,6 @@
+scenario,baseline_pred_tCO2,scenario_pred_tCO2,reduction_pct
+coal_to_gas_switch (40% of coal),805637.8,744042.4,7.65
+cut_idle_time (-30%),805637.8,804596.75,0.13
+efficiency_upgrade (-5% energy),805637.8,774127.6,3.91
+renewables (+5 pp share),805637.8,774968.94,3.81
+ALL_LEVERS_COMBINED,805637.8,691169.8,14.21
