@@ -11,6 +11,8 @@
 4. Explains it with **SHAP** (global importance, signal-family importance, local example).
 5. **Recommendation engine**: finds hotspot facilities (top 10% emission intensity within each sector), applies what-if levers to the *raw* inputs, rebuilds features with the same SQL, re-predicts, and reports % CO2 reduction.
 
+6. **CO2 -> CO step (`src/co_conversion.py`)**: CO is *derived*, not predicted by ML. Predicted CO2 of each facility x capturable share x capture rate x conversion efficiency x 28.01/44.01 (stoichiometry, 1 mol CO per mol CO2) = tonnes of CO (usable as syngas/fuel; energy = tonnes x 10.1 GJ/t). Net CO2 avoided = converted CO2 x (1 - penalty for the H2/electricity needed). **All capture/conversion/penalty values are ASSUMPTIONS**, so the resulting % depends on them far more than on the ML model.
+
 ## Setup and run
 ```bash
 python -m venv .venv && source .venv/bin/activate     # optional
@@ -35,6 +37,9 @@ Or step by step (from `src/`): `generate_data.py`, `build_features.py`, `train.p
 
 ## Sample output (this synthetic run, seed 42)
 See `outputs/metrics.json` and `outputs/recommend_summary.txt`.
+
+## CCU result (synthetic, assumption-driven)
+Base case (70% conversion, today's grid): ~174 kt CO, ~25% net CO2 avoided on hotspot plants (range 18-39% in the sensitivity grid). Choosing the same number of plants at random gives the same %, which shows the number comes from the assumptions, not from the ML model. See `outputs/ccu_results.json`, `outputs/ccu_sensitivity.csv`.
 
 ## Known limitations
 The synthetic target is nearly deterministic in energy x fuel mix, so scores are very high and Ridge is

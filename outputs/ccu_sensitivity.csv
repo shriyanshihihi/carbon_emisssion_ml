@@ -1,0 +1,13 @@
+scope,conversion_eff,grid,co_produced_kt,co_energy_TJ,net_co2_avoided_pct
+hotspots,0.5,today's grid,124.3,1255.7,18.19
+hotspots,0.5,cleaner grid,124.3,1255.7,21.82
+hotspots,0.7,today's grid,174.1,1758.0,25.46
+hotspots,0.7,cleaner grid,174.1,1758.0,30.55
+hotspots,0.9,today's grid,223.8,2260.3,32.73
+hotspots,0.9,cleaner grid,223.8,2260.3,39.28
+all facilities,0.5,today's grid,890.0,8988.6,18.19
+all facilities,0.5,cleaner grid,890.0,8988.6,21.83
+all facilities,0.7,today's grid,1245.9,12584.1,25.47
+all facilities,0.7,cleaner grid,1245.9,12584.1,30.56
+all facilities,0.9,today's grid,1601.9,16179.5,32.74
+all facilities,0.9,cleaner grid,1601.9,16179.5,39.29

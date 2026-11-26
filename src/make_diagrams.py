@@ -35,6 +35,8 @@ def architecture():
     arrow(ax, 7.5, 2.3, 7.5, 1.6)
     box(ax, 9.0, 0.3, 1.8, 1.3, "REPORTS\nhotspots.csv\nscenarios.csv\nSHAP plots", C["out"])
     arrow(ax, 8.7, 0.95, 9.0, 0.95)
+    box(ax, 3.1, 0.3, 2.6, 1.3, "CO2 -> CO (CCU)\ncapture share x conversion\nx 28/44 stoichiometry\n= CO tonnes, net CO2 avoided", C["sql"])
+    arrow(ax, 7.0, 2.3, 5.7, 1.5)
     ax.text(0.3, 1.5, "Same SQL is reused for\nwhat-if scenarios\n(one definition of every feature)",
             fontsize=8.5, style="italic", color="#374151")
     fig.savefig(DOCS / "architecture.png", dpi=150, bbox_inches="tight"); plt.close(fig)

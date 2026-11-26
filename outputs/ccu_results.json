@@ -1,0 +1,18 @@
+{
+  "co_per_co2_stoichiometry": 0.6364,
+  "hotspot_facilities": 35,
+  "base_case": {
+    "conversion_eff": 0.7,
+    "penalty": 0.25,
+    "co_produced_kt": 174.1,
+    "co_energy_TJ": 1758.0,
+    "net_co2_avoided_pct_of_hotspot_co2": 25.46
+  },
+  "random_same_count_facilities_pct": 25.4,
+  "operational_levers_pct (recommend.py)": 14.21,
+  "levers_plus_ccu_combined_pct (approx, multiplicative)": 36.05,
+  "sensitivity_range_pct": [
+    18.19,
+    39.29
+  ]
+}
